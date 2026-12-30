@@ -621,6 +621,7 @@ Feeds and speed calculators
 - [Using Chip Load calculations to improve cutting](http://www.shopbottools.com/mTechShop/files/ChipLoad_inch.pdf): by Shopbot, a chip load cheatsheet 
 - [Shopbot Feeds and Speeds Chart](http://s3.amazonaws.com/fablab-uc/handbooks/files/000/000/012/original/Feeds_and_Speeds_Chart.pdf?1457118600): chart for all the tools in the shopbot catalogue
 - [Carbide Feed and Speed Charts](https://www.the-carbide-end-mill-store.com/42.html): charts for Carbide milling bits
+- [CNC Feeds and Speeds Calculator](https://cnc-directory.com/cnc-feeds-and-speeds-calculator/): Free interactive milling calculator supporting metric and imperial units, spindle RPM, cutting speed, feed rate and chip load.
 
 Toolpath strategies
 
@@ -635,8 +636,7 @@ Toolpath strategies
   - [Trochoidal machining for the high-speed milling of pockets](https://www.sciencedirect.com/science/article/pii/S0924013616300310): paper by Wu Shixiong et al.
   - [Trochoidal milling](https://www.sciencedirect.com/science/article/pii/S0890695506001891): paper by M.Otkur, I.Lazoglu.
   - [Trochoidal milling: investigation of a new approach on uncut chip thickness modeling and cutting force simulation in an alternative path planning strategy](https://link.springer.com/article/10.1007/s00170-018-1967-0): paper by Farbod Akhavan Niaki
-
-
+ 
 ### Books
 
 Online
